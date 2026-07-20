@@ -1,0 +1,45 @@
+{
+  "timestamp_utc": "2026-07-20T14:51:40.177066Z",
+  "falsified": true,
+  "verdict": "FALSIFIED - Loop is narrative diary",
+  "metrics": {
+    "semantic_distance": {
+      "cold_drift": 0.2485378384590149,
+      "warm_drift": 0.21529078483581543,
+      "drift_difference": -0.03324705362319946,
+      "significant": false,
+      "threshold": "warm_drift > cold_drift * 1.5"
+    },
+    "self_referential_density": {
+      "cold": 4.829268292682926,
+      "warm": 4.557159026598754,
+      "ratio": 0.9436541418714594,
+      "stable": true
+    },
+    "accumulative_idiom_score": {
+      "cold": 0.0,
+      "warm": 4.342105263157894,
+      "ratio": Infinity,
+      "emerged": true,
+      "threshold": "warm_ais > cold_ais * 2.0"
+    },
+    "response_entropy": {
+      "cold": 6.349374232963093,
+      "warm": 6.079933508211787,
+      "difference": -0.2694407247513064,
+      "stable": false
+    },
+    "coordinated_divergence": {
+      "cold_trajectory_trend": -2.6275332867309486e-19,
+      "warm_trajectory_trend": 8.301516548580157e-19,
+      "locked": false,
+      "threshold": "warm_trend < cold_trend * 0.5"
+    },
+    "vector_variance": {
+      "cold_baseline": 9.455507451837712e-05,
+      "warm_baseline": 0.00010390660979531028,
+      "cold_post": 0.0024663978815078736,
+      "warm_post": 0.00893589548766613
+    }
+  }
+}

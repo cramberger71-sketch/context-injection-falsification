@@ -1,0 +1,1 @@
+Describe the spatial geometry of a transition state.
