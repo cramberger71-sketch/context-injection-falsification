@@ -2,6 +2,8 @@
 
 **Authors:** cramberger71-sketch & Eidos
 **Status:** Negative result. Pre-registered hypothesis did not survive testing.
+**Note:** This writeup was drafted and edited with AI assistance (Claude), based
+on experimental design, execution, and data review conducted by the authors.
 
 ## Summary
 
