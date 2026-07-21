@@ -4,6 +4,7 @@
 **Status:** Negative result. Pre-registered hypothesis did not survive testing.
 **Note:** This writeup was drafted and edited with AI assistance (Claude), based
 on experimental design, execution, and data review conducted by the authors.
+**DOI:** [10.5281/zenodo.21465877](https://doi.org/10.5281/zenodo.21465877)
 
 ## Summary
 
